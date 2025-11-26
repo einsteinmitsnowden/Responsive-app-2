@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Flexbox App (External CSS)</title>
+  <link rel="stylesheet" href="respos.css"></head>
+<body>
+  <div class="page">
+    <header class="nav">
+      <div class="brand">FlexApp</div>
+      <div class="actions">
+        <div class="muted">Welcome, User</div>
+        <button class="btn">New</button>
+      </div>
+    </header>
+
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <h1 id="title">Responsive Flexbox Dashboard</h1>
+        <p>Mobile-first layout using external CSS. Resize the window to see behavior.</p>
+      </div>
+      <div class="muted">Stats • Notifications • Quick actions</div>
+    </section>
+
+    <main class="main">
+      <div class="content">
+        <div class="cards">
+          <article class="card"><h3>Card 1</h3><p class="muted">Description 1</p></article>
+          <article class="card"><h3>Card 2</h3><p class="muted">Description 2</p></article>
+          <article class="card"><h3>Card 3</h3><p class="muted">Description 3</p></article>
+          <article class="card"><h3>Card 4</h3><p class="muted">Description 4</p></article>
+          <article class="card"><h3>Card 5</h3><p class="muted">Description 5</p></article>
+          <article class="card"><h3>Card 5</h3><p class="muted">Description 5</p></article>
+          <article class="card"><h3>Card 5</h3><p class="muted">Description 5</p></article>
+          <article class="card"><h3>Card 5</h3><p class="muted">Description 5</p></article>
+        </div>
+      </div>
+
+      <aside class="sidebar" aria-label="Sidebar">
+        <div><strong>Filters</strong></div>
+        <div class="muted">Category • Date • Status</div>
+        <div style="margin-top:.5rem">
+          <button class="btn">Apply</button>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer">© 2025 FlexApp — responsive by design</footer>
+  </div>
+</body>
+</html>
